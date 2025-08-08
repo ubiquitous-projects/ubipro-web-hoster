@@ -1,0 +1,36 @@
+{
+    "name": "ubipro-web-hoster",
+    "version": "1.0.0",
+    "description": "A Foundation and SASS based app for templating a web hoster website",
+    "private": true,
+    "main": "gulpfile.js",
+    "scripts": {
+        "dev": "gulp",
+        "prod": "gulp sass"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://www.github.com/ubiquitous-projects/ubipro-web-hoster.git"
+    },
+    "keywords": [
+        "ubipro",
+        "web",
+        "hoster",
+        "ubipro-web-hoster"
+    ],
+    "author": "Michael K Macharia",
+    "license": "AGPL Version 3",
+    "bugs": {
+        "url": "https://www.github.com/ubiquitous-projects/ubipro-web-hoster/issues"
+    },
+    "homepage": "https://www.github.com/ubiquitous-projects/ubipro-web-hoster#readme",
+    "dependencies": {
+        "gulp-autoprefixer": "^3.1.0"
+    },
+    "devDependencies": {
+        "gulp": "^3.9.0",
+        "gulp-autoprefixer": "^3.1.0",
+        "gulp-load-plugins": "^1.1.0",
+        "gulp-sass": "^2.1.0"
+    }
+}
